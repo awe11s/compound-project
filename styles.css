@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  --ink: #132b22;
+  --muted: #4d6358;
+  --paper: #f3f7f1;
+  --green: #a3f1b8;
+  --forest: #102a20;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #368552; outline-offset: 5px; }
+header { color: #f9fff8; background: var(--forest); }
+nav, .hero, main, footer { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; padding-block: 1.2rem; border-bottom: 1px solid #45705c; }
+nav div, .resources { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.brand { font-size: 1.2rem; font-weight: 800; text-decoration: none; }
+.hero { padding-block: clamp(3rem, 8vw, 6.5rem); }
+.eyebrow { color: var(--green); font-size: .85rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+h1, h2, h3 { line-height: 1.12; margin: 0; }
+h1 { font-size: clamp(2.65rem, 8vw, 5.8rem); letter-spacing: -.065em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.045em; }
+h3 { font-size: 1.3rem; }
+p { max-width: 66ch; }
+.hero p:not(.eyebrow) { color: #d5e9db; font-size: 1.12rem; }
+.button { display: inline-block; margin-top: .5rem; padding: .65rem 1rem; border-radius: .55rem; background: var(--green); color: var(--forest); font-weight: 750; text-decoration: none; }
+main section { padding-block: clamp(2.5rem, 6vw, 4.5rem); border-bottom: 1px solid #cfded1; }
+.journal { list-style: none; margin: 1.6rem 0 0; padding: 0 0 0 1.25rem; border-left: 2px solid #adcdb5; }
+.journal li { position: relative; padding-bottom: 1rem; }
+.journal li:last-child { padding-bottom: 0; }
+.journal li::before { content: ""; position: absolute; top: .3rem; left: -1.65rem; width: .65rem; height: .65rem; background: #267242; border-radius: 50%; }
+.journal p, .muted, figcaption { color: var(--muted); }
+.screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid #b9cbbd; border-radius: 1rem; }
+figcaption { padding-top: .7rem; }
+footer { padding-block: 1.8rem; font-size: .9rem; color: var(--muted); }

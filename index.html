@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compound is Alex Wellington’s CS 4720 Android project for learning and practicing investing.">
+  <title>Compound | CS 4720 Project Journal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Project">
+      <a class="brand" href="#">Compound</a>
+      <div><a href="#milestones">Milestones</a><a href="#screens">Screens</a><a href="#team">Team</a></div>
+    </nav>
+    <section class="hero" aria-labelledby="title">
+      <p class="eyebrow">CS 4720 · Fall 2026</p>
+      <h1 id="title">Practice investing.<br>Build real habits.</h1>
+      <p>Compound is an Android app for beginners who want to learn how investing works before risking real money. Start with $10,000 in simulated cash, practice with real stock quotes, and build a routine with daily quizzes and leagues.</p>
+      <a class="button" href="compound-pitch.pptx">Download the original pitch slides</a>
+    </section>
+  </header>
+  <main>
+    <section id="milestones" aria-labelledby="milestones-title">
+      <h2 id="milestones-title">Project milestones</h2>
+      <ol class="journal">
+        <li><h3>Pitch</h3><p>Proposed a practice-investing app with three connected activities: simulated trading, short lessons, and friendly leagues.</p></li>
+        <li><h3>Show &amp; Tell 1</h3><p>Mapped the login, portfolio, progress, and league screens. Planned the Firestore collections and access rules, and selected Finnhub quotes, in-app chat, and Android sharing as optional features.</p></li>
+        <li><h3>Show &amp; Tell 2</h3><p>Built a playable portfolio with email/password login, real quotes, a historical chart, and one-share buy and sell transactions. Added username editing and discovery, with Learn and League available in the navigation.</p></li>
+        <li><h3>Demo Day</h3><p>Brought the portfolio, learning, and league flows together in one APK. The final app supports an interactive price chart, daily quiz scoring and badge sharing, invite-code leagues, member progress, and real-time group chat.</p></li>
+        <li><h3>Final submission</h3><p>Polished portfolio labels and the leaderboard, documented the implemented features and AI assistance, and packaged the signed Android APK for grading.</p></li>
+      </ol>
+    </section>
+    <section id="screens" aria-labelledby="screens-title">
+      <h2 id="screens-title">Final app screens</h2>
+      <div class="screens">
+        <figure><a href="portfolio.webp"><img src="portfolio.webp" alt="Compound portfolio with simulated account value, cash, stock quotes, and holdings" width="540" height="1200" loading="lazy"></a><figcaption><strong>Portfolio</strong><br>Review balances, positions, and daily price moves.</figcaption></figure>
+        <figure><a href="learn.webp"><img src="learn.webp" alt="Learn tab with a daily quiz, streak, and readiness checklist" width="540" height="1200" loading="lazy"></a><figcaption><strong>Learn</strong><br>Take a daily lesson and track progress.</figcaption></figure>
+        <figure><a href="league.webp"><img src="league.webp" alt="League tab with username search and league controls, with invite codes redacted" width="540" height="1200" loading="lazy"></a><figcaption><strong>League</strong><br>Find other users, create a league, or join by code.</figcaption></figure>
+        <figure><a href="profile.webp"><img src="profile.webp" alt="Profile tab with dark mode and username settings, with the email address redacted" width="540" height="1200" loading="lazy"></a><figcaption><strong>Profile</strong><br>Manage your username, theme, and account.</figcaption></figure>
+      </div>
+    </section>
+    <section id="team" aria-labelledby="team-title">
+      <h2 id="team-title">Team and contributions</h2>
+      <p><strong>Alex Wellington</strong> worked on the product concept, Android UI, Firebase integration, testing, and demo as a solo project. The app uses Kotlin, Jetpack Compose, Firebase Authentication, Cloud Firestore, and Finnhub.</p>
+      <p>Codex assisted with project setup and code changes, including Gradle troubleshooting, component testing, bug fixes, and league messaging.</p>
+      <p class="resources"><a href="https://github.com/awe11s/compound">Source and README</a> <a href="https://github.com/awe11s/compound/releases/tag/final-v1">Android APK release</a></p>
+      <p class="muted">The source and APK links require access to the private course repository.</p>
+    </section>
+  </main>
+  <footer>Compound · Alex Wellington · CS 4720</footer>
+</body>
+</html>
